@@ -1,0 +1,126 @@
+:root {
+  color-scheme: light;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root,
+.app-shell {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(180deg, #a3d8ff 0%, #87cefa 45%, #edd6bb 100%);
+  overflow: hidden;
+}
+
+.game-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.ui-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hud {
+  display: flex;
+  justify-content: flex-end;
+  padding: 18px;
+}
+
+.scoreboard {
+  display: inline-flex;
+  gap: 14px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.18);
+  color: #fff;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.menu {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  pointer-events: auto;
+}
+
+.card {
+  width: min(420px, calc(100% - 40px));
+  padding: 28px;
+  border-radius: 28px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+  text-align: center;
+}
+
+.menu h1 {
+  margin: 0;
+  color: #182135;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.menu p {
+  margin: 0;
+  color: #4a4a4a;
+}
+
+.menu button,
+.menu select {
+  width: 100%;
+  min-height: 48px;
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+}
+
+.menu button {
+  background: #ff6b35;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.16s ease, background 0.16s ease;
+}
+
+.menu button:hover {
+  transform: translateY(-2px);
+  background: #e25224;
+}
+
+.option-row {
+  display: grid;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+}
+
+.option-row label {
+  color: #5c5c5c;
+  font-size: 0.95rem;
+}
+
+.option-row select {
+  padding: 12px 14px;
+  background: #fff;
+  border: 2px solid #e8e8e8;
+}
